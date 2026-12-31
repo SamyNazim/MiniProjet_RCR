@@ -1,0 +1,101 @@
+
+=== Draft | Puis-je m'inscrire après le 15 septembre ?
+{"affirmations": [{"texte": "Au-delà du 15 septembre, aucune inscription ne peut être validée sans dérogation exceptionnelle accordée par la scolarité.", "phrases": ["P1.2"]}, {"texte": "Une demande de dérogation peut être déposée jusqu'au 30 septembre en cas de force majeure, de maladie ou de changement de situation familiale.", "phrases": ["P4.1"]}], "statut": "partiel"}
+
+=== Checks | Puis-je m'inscrire après le 15 septembre ?
+{
+  "verifications": [
+    {
+      "raison": "Les extraits confirment que l'inscription après le 15 septembre nécessite une dérogation exceptionnelle.",
+      "prouve": true,
+      "utile": true
+    },
+    {
+      "raison": "Les extraits précisent les conditions et la date limite pour déposer une demande de dérogation.",
+      "prouve": true,
+      "utile": true
+    }
+  ],
+  "reponse_complete": true
+}
+
+=== Draft | Quelle est la part de l'évaluation continue dans la note finale ?
+{"affirmations": [{"texte": "L'évaluation continue représente 40 pour cent de la note finale.", "phrases": ["P1.1"]}], "statut": "repondu"}
+
+=== Checks | Quelle est la part de l'évaluation continue dans la note finale ?
+{"verifications": [{"raison": "L'affirmation reprend exactement le chiffre mentionné dans les extraits concernant la part de l'évaluation continue.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Quels documents faut-il pour demander une bourse sociale ?
+{"affirmations": [{"texte": "Un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois doit être joint au dossier.", "phrases": ["P6.1"]}], "statut": "partiel"}
+
+=== Checks | Quels documents faut-il pour demander une bourse sociale ?
+{"verifications": [{"raison": "L'affirmation cite exactement le document requis mentionné dans les extraits.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?
+{"affirmations": [{"texte": "La bourse sociale est attribuée aux étudiants dont le revenu familial mensuel est inférieur ou égal à 25 000 dinars, dont la moyenne est supérieure ou égale à 12 sur 20 et dont l'assiduité est supérieure ou égale à 16 sur 20.", "phrases": ["P1.1"]}], "statut": "partiel"}
+
+=== Checks | Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?
+{"verifications": [{"raison": "Les extraits précisent que la moyenne requise est d'au moins 12, ce qui contredit directement l'affirmation selon laquelle un étudiant avec une moyenne de 11 peut obtenir la bourse.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?
+{"affirmations": [{"texte": "La connexion est limitée à trois appareils par étudiant.", "phrases": ["P1.2"]}], "statut": "partiel"}
+
+=== Checks | Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?
+{"verifications": [{"raison": "L'affirmation précise la limite de trois appareils par étudiant, ce qui répond directement au nombre d'appareils connectables.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Que faire si j'ai perdu l'accès à mon compte étudiant ?
+{"affirmations": [{"texte": "En cas de perte d'accès, l'étudiant doit contacter le support informatique.", "phrases": ["P2.1"]}, {"texte": "Le délai de rétablissement est de 48 heures ouvrées.", "phrases": ["P2.2"]}], "statut": "repondu"}
+
+=== Checks | Que faire si j'ai perdu l'accès à mon compte étudiant ?
+{"verifications": [{"raison": "L'affirmation correspond exactement au texte fourni qui indique la procédure à suivre.", "prouve": true, "utile": true}, {"raison": "L'affirmation reprend fidèlement l'information présente dans les extraits concernant le délai.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Quelle est la durée minimale d'un stage de licence ?
+{"affirmations": [{"texte": "Le stage obligatoire de licence dure 12 semaines minimum.", "phrases": ["P1.1"]}], "statut": "repondu"}
+
+=== Checks | Quelle est la durée minimale d'un stage de licence ?
+{"verifications": [{"raison": "L'affirmation répète exactement l'information contenue dans les extraits concernant la durée minimale.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?
+{"affirmations": [{"texte": "La bibliothèque sera fermée le samedi 3 octobre 2026 en raison de travaux.", "phrases": ["P1.1"]}], "statut": "indisponible"}
+
+=== Checks | La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?
+{"verifications": [{"raison": "L'affirmation indique que la bibliothèque est fermée ce jour-là, ce qui contredit directement la question supposant qu'elle soit ouverte.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?
+{"affirmations": [{"texte": "Les étudiants salariés dont le revenu mensuel est inférieur à 15000 dinars peuvent demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu.", "phrases": ["P1.1"]}], "statut": "partiel"}
+
+=== Checks | Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?
+{"verifications": [{"raison": "L'affirmation reprend intégralement les conditions (revenu < 15000, statut salarié) et la procédure (documents requis) mentionnées dans l'extraits.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Puis-je emprunter 12 livres à la bibliothèque ?
+{"affirmations": [{"texte": "Les étudiants peuvent emprunter jusqu'à 3 documents pour une durée de 21 jours.", "phrases": ["P1.1"]}], "statut": "indisponible"}
+
+=== Checks | Puis-je emprunter 12 livres à la bibliothèque ?
+{"verifications": [{"raison": "La limite d'emprunt est de 3 documents, ce qui contredit la demande de 12 livres.", "prouve": false, "utile": true}], "reponse_complete": true}
+
+=== Draft | L'université peut-elle me demander mon mot de passe par courriel ?
+{"affirmations": [{"texte": "L'université ne demande jamais de mot de passe.", "phrases": ["P1.2"]}, {"texte": "Les étudiants ne doivent jamais communiquer leur mot de passe par courriel ou téléphone.", "phrases": ["P1.1"]}], "statut": "indisponible"}
+
+=== Checks | L'université peut-elle me demander mon mot de passe par courriel ?
+{"verifications": [{"raison": "L'affirmation nie la possibilité que l'université demande le mot de passe, ce qui contredit directement la question supposant qu'elle pourrait le faire.", "prouve": false, "utile": true}, {"raison": "L'affirmation interdit explicitement la communication du mot de passe par courriel, ce qui répond à la question en indiquant que cela ne doit pas se produire.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Que se passe-t-il si je suis absent à un examen sans justificatif ?
+{"affirmations": [{"texte": "L'absence non justifiée entraîne la note de zéro.", "phrases": ["P1.2"]}], "statut": "repondu"}
+
+=== Checks | Que se passe-t-il si je suis absent à un examen sans justificatif ?
+{"verifications": [{"raison": "L'affirmation répète exactement ce que disent les extraits concernant la conséquence d'une absence sans justificatif.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Quand a lieu la session de rattrapage ?
+{"affirmations": [{"texte": "La session de rattrapage se déroule en février.", "phrases": ["P1.1", "P2.2"]}], "statut": "partiel"}
+
+=== Checks | Quand a lieu la session de rattrapage ?
+{"verifications": [{"raison": "Les extraits confirment explicitement que le rattrapage a lieu en février.", "prouve": true, "utile": true}], "reponse_complete": true}
+
+=== Draft | Quelle est la politique de l'université concernant les fusées étudiantes ?
+{"affirmations": [], "statut": "indisponible"}
+
+=== Draft | Puis-je obtenir une bourse si mon justificatif de revenu manque ?
+{"affirmations": [{"texte": "Sans le justificatif de revenu familial, la demande est considérée comme incomplète.", "phrases": ["P1.2"]}], "statut": "indisponible"}
+
+=== Checks | Puis-je obtenir une bourse si mon justificatif de revenu manque ?
+{"verifications": [{"raison": "L'affirmation explique que l'absence de justificatif rend la demande incomplète, ce qui prouve qu'on ne peut pas obtenir la bourse dans cette situation.", "prouve": true, "utile": true}], "reponse_complete": true}
